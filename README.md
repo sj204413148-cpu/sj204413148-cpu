@@ -18,7 +18,7 @@
 | **CareerLoom · 职航** | 大学生智能求职平台：真实岗位、学生画像、五因子匹配、投递与面试跟踪、企业核验。Java 后端 + Vue 3，Docker / Caddy 部署，GitLab CI/CD | [careerloom.app](https://careerloom.app) |
 | **考了么** | 在线刷题站：文职 / 考研 / 公基，9 万+ 内置题 + 2.9 万自建题，错题本、间隔复习、AI 解析。Node + SQLite，自建题库导入与对账工具链 | [kaogong.clotup.tech](https://kaogong.clotup.tech) |
 | **研习台 · AI 学习教练** | 私有 RAG 知识库 + 苏格拉底追问 + FSRS 记忆卡的学习工作台。FastAPI + React + PostgreSQL / ChromaDB，Docker 自部署 | [coach.careerloom.app](https://coach.careerloom.app) · [仓库](https://github.com/sj204413148-cpu/learning-coach-workbench) |
-| **Clot OS 个人主页** | 模拟桌面操作系统的个人网站（基于开源 xiaozao-os 改造） | [clot.cloudzyro.app](https://clot.cloudzyro.app) |
+| **Clot OS 个人主页** | 模拟桌面操作系统的个人网站（基于开源 xiaozao-os 改造） | [clotup.tech](https://clotup.tech) |
 
 ## 📂 本页仓库精选
 
@@ -33,5 +33,5 @@
 
 ## 📫 找到我
 
-- 个人主页：[clot.cloudzyro.app](https://clot.cloudzyro.app)
+- 个人主页：[clotup.tech](https://clotup.tech)
 - 主项目：[CareerLoom · careerloom.app](https://careerloom.app)
